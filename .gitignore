@@ -1,0 +1,12 @@
+docs/implementation-decisions/
+docs/new-skills/
+scripts/
+results/
+evals/
+.venv
+reports/
+results/
+.agents/
+.antigravitycli/
+.backup/
+

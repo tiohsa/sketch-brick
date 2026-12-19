@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sketch-brick",
+  "version": "1.0.0",
+  "description": "Lightweight spec-driven AI agent skill set (sb-*) covering architecture setup, specification authoring, TDD, E2E testing, and code review gate.",
+  "author": {
+    "name": "tiohsa"
+  },
+  "repository": "https://github.com/tiohsa/sketch-brick"
+}
